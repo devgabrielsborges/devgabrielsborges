@@ -1,5 +1,5 @@
-<h1 align="center"><img src="https://user-images.githubusercontent.com/72663882/171687151-bb31c996-c9d2-49c8-b593-734946893b23.gif" alt="waving hand gif" aria-hidden="true" width="30" /> Everything is self-evident</h1>
-<h3 align="center"><em>— René Descartes</em></h3>
+<h1 align="center"><img src="https://user-images.githubusercontent.com/72663882/171687151-bb31c996-c9d2-49c8-b593-734946893b23.gif" alt="waving hand gif" aria-hidden="true" width="30" /> Only one man ever understood me, and he didn't understand me</h1>
+<h3 align="center"><em>— Georg Wilhelm Friedrich Hegel</em></h3>
 
 
 <div style="padding: 15px; margin-top: 20px; margin-bottom: 20px;">
@@ -7,7 +7,7 @@
 ## 🚀 Working on:
 
 <div class="card" align="left" style="width: 48%; float: left; clear: both; margin-bottom: 20px; border: 1px solid #2f80ed; border-radius: 10px; padding: 16px; background-color: #0d1117;">
-  <h3><a href="https://github.com/devgabrielsborges/weni_eda_agent">weni_eda_agent</a></h3>
+  <h3><a href="https://github.com/devgabrielsborges/eda_agent">eda_agent</a></h3>
   <p>Weni Data Science Internship Challenge</p>
 </div>
 
@@ -23,7 +23,7 @@
 
 <div style="clear: both;"></div>
 
-<p align="right"><em>Last updated: 2026-12-16</em></p>
+<p align="right"><em>Last updated: 2026-12-17</em></p>
 
 </div>
 
